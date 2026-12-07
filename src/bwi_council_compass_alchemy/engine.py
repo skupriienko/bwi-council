@@ -227,7 +227,7 @@ def find_geodesic_path(
 def spark_idea_catalyst(domain: str, seed: int = 0) -> IdeaSpark:
     """Generate deterministic Idea Catalyst (#17) TRIZ/BWI combinatorial spark."""
     clean_domain = domain.strip() or "systems_engineering"
-    digest = hashlib.sha256(f"{clean_domain}:{seed}".encode("utf-8")).digest()
+    digest = hashlib.sha256(f"{clean_domain}:{seed}".encode()).digest()
     triz_idx = int.from_bytes(digest[:4], "big") % len(TRIZ_PRINCIPLES)
     bwi_idx = int.from_bytes(digest[4:8], "big") % len(BWI_OPERATORS)
     triz = TRIZ_PRINCIPLES[triz_idx]

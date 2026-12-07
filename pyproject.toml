@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bwi-council-compass-alchemy"
+version = "0.1.0"
+description = "Open-Core Apache-2.0 Consolidated 5 BWI Card Decks: Inner Council (#14), Values Compass (#15), Narrative Alchemy (#16), Geodesic Concept Path, and Idea Catalyst (#17)."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = []
+authors = [
+    { name = "TOKQOR Systems" }
+]
+keywords = ["bwi", "inner-council", "values-compass", "narrative-alchemy", "geodesic", "triz", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+bwi-council-compass-alchemy = "bwi_council_compass_alchemy.cli:main"
+bwi-council-compass-alchemy-mcp = "bwi_council_compass_alchemy.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true

@@ -2,13 +2,13 @@
 
 from __future__ import annotations
 
-from bwi_council_compass_alchemy.engine import (
+from bwi_council.engine import (
     resolve_values_compass,
     run_inner_council,
     spark_idea_catalyst,
     transform_narrative_alchemy,
 )
-from bwi_council_compass_alchemy.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
+from bwi_council.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
 
 
 def test_fuzz_empty_and_extreme_inputs_never_crash() -> None:

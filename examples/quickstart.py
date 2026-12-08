@@ -1,0 +1,24 @@
+"""Quickstart example for bwi-council."""
+from bwi_council import (
+    find_geodesic_path,
+    resolve_values_compass,
+    run_inner_council,
+    spark_idea_catalyst,
+    transform_narrative_alchemy,
+)
+
+verdict = run_inner_council("Migrate monolith to modular services before Q3")
+assert verdict.votes
+
+compass = resolve_values_compass(speed=0.7, rigor=0.9, autonomy=0.6, safety=0.8)
+assert compass.cardinal_direction
+
+arc = transform_narrative_alchemy("Platform Team", "legacy schema lock-in")
+assert len(arc.acts) == 5
+
+geo = find_geodesic_path("biology", "distributed-systems")
+assert isinstance(geo.found, bool)
+
+spark = spark_idea_catalyst("observability", seed=42)
+assert spark.synthesis_prompt
+print("bwi-council quickstart OK:", verdict.consensus_stance)

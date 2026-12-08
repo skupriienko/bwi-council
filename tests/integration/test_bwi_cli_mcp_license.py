@@ -7,9 +7,9 @@ import io
 import json
 from pathlib import Path
 
-from bwi_council_compass_alchemy.cli import main as cli_main
-from bwi_council_compass_alchemy.license_guard import check_license_status, create_license_key
-from bwi_council_compass_alchemy.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from bwi_council.cli import main as cli_main
+from bwi_council.license_guard import check_license_status, create_license_key
+from bwi_council.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 
 
 def test_integration_cli_end_to_end() -> None:

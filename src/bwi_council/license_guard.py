@@ -1,4 +1,4 @@
-"""Offline commercial/community license guard for bwi-council-compass-alchemy."""
+"""Offline commercial/community license guard for bwi-council."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from typing import Any
 KEY_PREFIX = "BWI-ENT-V1"
 ENV_LICENSE_KEY = "BWI_COUNCIL_COMPASS_ALCHEMY_LICENSE_KEY"
 ENV_LICENSE_SECRET = "BWI_COUNCIL_COMPASS_ALCHEMY_HMAC_SECRET"
-DEFAULT_PUBLIC_VERIFY_SECRET = "bwi-council-compass-alchemy-offline-v1-hmac-key"
+DEFAULT_PUBLIC_VERIFY_SECRET = "bwi-council-offline-v1-hmac-key"
 
 
 @dataclass(frozen=True, slots=True)
@@ -41,7 +41,7 @@ class LicenseStatus:
 
 def default_license_path() -> Path:
     """Return the default user-level license file path."""
-    return Path.home() / ".config" / "bwi-council-compass-alchemy" / "license.key"
+    return Path.home() / ".config" / "bwi-council" / "license.key"
 
 
 def _b64url_encode(raw: bytes) -> str:

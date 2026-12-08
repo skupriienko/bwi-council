@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "bwi-council-compass-alchemy"
-version = "0.1.0"
-description = "Open-Core Apache-2.0 Consolidated 5 BWI Card Decks: Inner Council (#14), Values Compass (#15), Narrative Alchemy (#16), Geodesic Concept Path, and Idea Catalyst (#17)."
+name = "bwi-council"
+version = "0.1.1"
+description = "Replace ad-hoc architectural brainstorming with repeatable, auditable trade-off synthesis: 5-in-1 Inner Council debate simulator, cosine Values Compass, Narrative Alchemy, Geodesic path finder, and Idea Catalyst."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
@@ -23,8 +23,8 @@ classifiers = [
 ]
 
 [project.scripts]
-bwi-council-compass-alchemy = "bwi_council_compass_alchemy.cli:main"
-bwi-council-compass-alchemy-mcp = "bwi_council_compass_alchemy.mcp_server:main"
+bwi-council = "bwi_council.cli:main"
+bwi-council-mcp = "bwi_council.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -49,6 +49,6 @@ warn_unused_configs = true
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/bwi-council-compass-alchemy"
+Repository = "https://github.com/skupriienko/bwi-council"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/bwi-council-compass-alchemy/issues"
+Issues = "https://github.com/skupriienko/bwi-council/issues"

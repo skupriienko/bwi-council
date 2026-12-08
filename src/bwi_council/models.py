@@ -1,4 +1,4 @@
-"""Data models for bwi-council-compass-alchemy."""
+"""Data models for bwi-council."""
 
 from __future__ import annotations
 

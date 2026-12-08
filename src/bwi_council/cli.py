@@ -1,4 +1,4 @@
-"""CLI entrypoint for bwi-council-compass-alchemy."""
+"""CLI entrypoint for bwi-council."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ from .license_guard import check_license_status
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="bwi-council-compass-alchemy",
+        prog="bwi-council",
         description="5 BWI Card Decks: Inner Council, Compass, Alchemy, Geodesic & Catalyst",
     )
     sub = parser.add_subparsers(dest="command", required=True)

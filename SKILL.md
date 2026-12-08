@@ -1,9 +1,9 @@
 ---
-name: bwi-council-compass-alchemy
+name: bwi-council
 description: Open-Core Apache-2.0 Consolidated 5 BWI Card Decks combining Inner Council (#14), Values Compass (#15), Narrative Alchemy (#16), Geodesic Concept Path, and Idea Catalyst (#17).
 ---
 
-# bwi-council-compass-alchemy
+# bwi-council
 
 Run deterministic structured synthesis across 5 BWI creative & decision-making card decks with zero runtime dependencies.
 
@@ -11,22 +11,22 @@ Run deterministic structured synthesis across 5 BWI creative & decision-making c
 
 ```bash
 # Run Inner Council (#14) multi-archetype boardroom debate
-bwi-council-compass-alchemy council --dilemma "Migrate monolith to event-driven core"
+bwi-council council --dilemma "Migrate monolith to event-driven core"
 
 # Resolve Values Compass (#15) trade-off cardinal vector
-bwi-council-compass-alchemy compass --speed 0.8 --rigor 0.9 --autonomy 0.6 --safety 0.95
+bwi-council compass --speed 0.8 --rigor 0.9 --autonomy 0.6 --safety 0.95
 
 # Transform problem via Narrative Alchemy (#16) 5-act story arc
-bwi-council-compass-alchemy alchemy --hero "Platform Team" --obstacle "Zero-downtime migration"
+bwi-council alchemy --hero "Platform Team" --obstacle "Zero-downtime migration"
 
 # Find shortest Geodesic conceptual path between distant domains
-bwi-council-compass-alchemy geodesic --source biology --target distributed_systems
+bwi-council geodesic --source biology --target distributed_systems
 
 # Generate Idea Catalyst (#17) TRIZ/BWI card spark
-bwi-council-compass-alchemy catalyst --domain "database_indexing" --seed 42
+bwi-council catalyst --domain "database_indexing" --seed 42
 
 # Start MCP stdio JSON-RPC 2.0 server (protocol 2026-07-28)
-bwi-council-compass-alchemy-mcp
+bwi-council-mcp
 ```
 
 ## MCP Tools (`2026-07-28`)

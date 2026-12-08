@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import random
 
-from bwi_council_compass_alchemy.engine import (
+from bwi_council.engine import (
     find_geodesic_path,
     resolve_values_compass,
     run_inner_council,

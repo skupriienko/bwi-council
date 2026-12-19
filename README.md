@@ -21,6 +21,7 @@ bwi-council --help
 
 ```python
 """Quickstart example for bwi-council."""
+
 from bwi_council import (
     find_geodesic_path,
     resolve_values_compass,

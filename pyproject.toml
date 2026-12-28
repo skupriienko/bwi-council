@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=75.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inner-council"
+version = "0.1.2"
+description = "Replace ad-hoc architectural brainstorming with repeatable, auditable trade-off synthesis: 5-in-1 Inner Council debate simulator, cosine Values Compass, Narrative Alchemy, Geodesic path finder, and Idea Catalyst."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = []
+authors = [
+    { name = "Serhii Kupriienko" }
+]
+keywords = ["inner-council", "values-compass", "narrative-alchemy", "geodesic", "tradeoff-synthesis", "decision-support", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+inner-council = "inner_council.cli:main"
+inner-council-mcp = "inner_council.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+
+[project.urls]
+Homepage = "https://skupriienko.github.io/"
+Repository = "https://github.com/skupriienko/inner-council"
+Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
+Issues = "https://github.com/skupriienko/inner-council/issues"
+
+[tool.setuptools.package-data]
+inner_council = ["py.typed"]
